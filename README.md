@@ -24,7 +24,7 @@ Donut runs on Apple Silicon Macs, on Windows (x64 and ARM64) and on Linux (x64 a
 
 | Platform | Download | Run |
 |----------|----------|-----|
-| **Windows x64** | [Donut-x64.7z](../../releases) | Run installer → launch Donut |
+| **Windows x64** | [donutbrowser-x64.7z](../../releases) | Run installer → launch Donut |
 | **Linux x64** | [Donut-Linux-x64.run](../../releases) | `chmod +x` → run installer |
 | **macOS Apple Silicon** | [Donut_0.38.0_aarch64.dmg](../../releases) | Open DMG → drag to Applications |
 
